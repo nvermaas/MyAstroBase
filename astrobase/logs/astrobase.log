@@ -30101,3 +30101,209 @@
 [24/Jan/2024 15:55:48,978] handle_pre_save(240122001 - Andromeda Swirled - M31, Andromeda Galaxy)
 [24/Jan/2024 15:55:48,982] handle_post_save(240122001 - Andromeda Swirled - M31, Andromeda Galaxy)
 [24/Jan/2024 15:55:48,986] update observation = 240122001
+[14/Sep/2025 17:59:25,551] SIGNAL : pre_save Observation(250111002 - Uranus, Oberon - Aries, Uranus)
+[14/Sep/2025 17:59:25,552] handle_pre_save(250111002 - Uranus, Oberon - Aries, Uranus)
+[14/Sep/2025 17:59:25,563] handle_post_save(250111002 - Uranus, Oberon - Aries, Uranus)
+[14/Sep/2025 18:11:59,345] SIGNAL : pre_save Observation(250113001 - Uranus Zoom - Aries, Uranus)
+[14/Sep/2025 18:11:59,345] handle_pre_save(250113001 - Uranus Zoom - Aries, Uranus)
+[14/Sep/2025 18:11:59,354] handle_post_save(250113001 - Uranus Zoom - Aries, Uranus)
+[14/Sep/2025 18:11:59,355] update observation = 250113001
+[14/Sep/2025 19:05:21,184] SIGNAL : pre_save Observation(250113001 - Uranus Zoom - Aries, Uranus)
+[14/Sep/2025 19:05:21,184] handle_pre_save(250113001 - Uranus Zoom - Aries, Uranus)
+[14/Sep/2025 19:05:21,194] handle_post_save(250113001 - Uranus Zoom - Aries, Uranus)
+[14/Sep/2025 19:05:21,194] update observation = 250113001
+[14/Sep/2025 19:39:04,382] SIGNAL : pre_save Observation(250111002 - Uranus, Oberon - Aries, Uranus)
+[14/Sep/2025 19:39:04,382] handle_pre_save(250111002 - Uranus, Oberon - Aries, Uranus)
+[14/Sep/2025 19:39:04,400] handle_post_save(250111002 - Uranus, Oberon - Aries, Uranus)
+[14/Sep/2025 19:57:42,918] SIGNAL : pre_save Observation(240108009 - Saturn, Titan, Iapetus - Aquarius, Saturn, Titan)
+[14/Sep/2025 19:57:42,918] handle_pre_save(240108009 - Saturn, Titan, Iapetus - Aquarius, Saturn, Titan)
+[14/Sep/2025 19:57:42,922] handle_post_save(240108009 - Saturn, Titan, Iapetus - Aquarius, Saturn, Titan)
+[14/Sep/2025 19:57:42,922] update observation = 240108009
+[14/Sep/2025 20:00:49,997] SIGNAL : pre_save Observation(240108009 - Saturn, Titan, Iapetus - Aquarius, Saturn, Titan)
+[14/Sep/2025 20:00:49,998] handle_pre_save(240108009 - Saturn, Titan, Iapetus - Aquarius, Saturn, Titan)
+[14/Sep/2025 20:00:50,009] handle_post_save(240108009 - Saturn, Titan, Iapetus - Aquarius, Saturn, Titan)
+[14/Sep/2025 20:00:50,009] update observation = 240108009
+[14/Sep/2025 20:02:44,749] SIGNAL : pre_save Observation(240108009 - Saturn, Titan, Iapetus - Aquarius, Saturn, Titan)
+[14/Sep/2025 20:02:44,749] handle_pre_save(240108009 - Saturn, Titan, Iapetus - Aquarius, Saturn, Titan)
+[14/Sep/2025 20:02:44,755] handle_post_save(240108009 - Saturn, Titan, Iapetus - Aquarius, Saturn, Titan)
+[14/Sep/2025 20:02:44,755] update observation = 240108009
+[14/Sep/2025 20:04:18,692] SIGNAL : pre_save Observation(240108009 - Saturn, Titan, Iapetus - Aquarius, Saturn, Titan)
+[14/Sep/2025 20:04:18,692] handle_pre_save(240108009 - Saturn, Titan, Iapetus - Aquarius, Saturn, Titan)
+[14/Sep/2025 20:04:18,701] handle_post_save(240108009 - Saturn, Titan, Iapetus - Aquarius, Saturn, Titan)
+[14/Sep/2025 20:04:18,701] update observation = 240108009
+[15/Sep/2025 19:58:27,701] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[15/Sep/2025 19:58:27,702] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[15/Sep/2025 19:58:27,713] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[15/Sep/2025 19:58:27,714] update observation = 211009004
+[15/Sep/2025 19:59:37,655] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[15/Sep/2025 19:59:37,655] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[15/Sep/2025 19:59:37,660] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[15/Sep/2025 19:59:37,660] update observation = 211009004
+[15/Sep/2025 20:05:03,616] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[15/Sep/2025 20:05:03,616] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[15/Sep/2025 20:05:03,635] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[15/Sep/2025 20:05:03,636] update observation = 211009004
+[16/Sep/2025 20:46:40,431] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[16/Sep/2025 20:46:40,431] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[16/Sep/2025 20:46:40,451] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[16/Sep/2025 20:46:40,451] update observation = 211009004
+[16/Sep/2025 20:50:38,185] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[16/Sep/2025 20:50:38,185] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[16/Sep/2025 20:50:38,205] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[16/Sep/2025 20:50:38,206] update observation = 211009004
+[16/Sep/2025 21:05:49,451] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[16/Sep/2025 21:05:49,451] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[16/Sep/2025 21:05:49,464] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[16/Sep/2025 21:05:49,464] update observation = 211009004
+[17/Sep/2025 08:19:28,290] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[17/Sep/2025 08:19:28,291] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[17/Sep/2025 08:19:28,315] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[17/Sep/2025 08:19:28,315] update observation = 211009004
+[17/Sep/2025 08:19:54,234] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[17/Sep/2025 08:19:54,234] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[17/Sep/2025 08:19:54,242] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[17/Sep/2025 08:19:54,242] update observation = 211009004
+[17/Sep/2025 14:58:54,867] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[17/Sep/2025 14:58:54,867] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[17/Sep/2025 14:58:54,886] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[17/Sep/2025 14:58:54,887] update observation = 211009004
+[17/Sep/2025 16:31:21,197] SIGNAL : pre_save Observation(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:31:21,197] handle_pre_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:31:21,216] handle_post_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:31:21,216] update observation = 201120006
+[17/Sep/2025 16:39:03,956] SIGNAL : pre_save Observation(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:39:03,957] handle_pre_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:39:03,972] handle_post_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:39:03,972] update observation = 201120006
+[17/Sep/2025 16:41:00,828] SIGNAL : pre_save Observation(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:41:00,828] handle_pre_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:41:00,847] handle_post_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:41:00,848] update observation = 201120006
+[17/Sep/2025 16:47:25,501] SIGNAL : pre_save Observation(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:47:25,501] handle_pre_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:47:25,517] handle_post_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:47:25,518] update observation = 201120006
+[17/Sep/2025 16:47:28,598] SIGNAL : pre_save Observation(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:47:28,598] handle_pre_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:47:28,614] handle_post_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:47:28,614] update observation = 201120006
+[17/Sep/2025 16:50:35,631] SIGNAL : pre_save Observation(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:50:35,631] handle_pre_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:50:35,640] handle_post_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:50:35,640] update observation = 201120006
+[17/Sep/2025 16:52:17,229] SIGNAL : pre_save Observation(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:52:17,229] handle_pre_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:52:17,246] handle_post_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:52:17,247] update observation = 201120006
+[17/Sep/2025 16:52:17,878] SIGNAL : pre_save Observation(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:52:17,878] handle_pre_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:52:17,890] handle_post_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:52:17,891] update observation = 201120006
+[17/Sep/2025 16:53:09,141] SIGNAL : pre_save Observation(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:53:09,142] handle_pre_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:53:09,157] handle_post_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:53:09,158] update observation = 201120006
+[17/Sep/2025 16:57:12,824] SIGNAL : pre_save Observation(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:57:12,824] handle_pre_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:57:12,840] handle_post_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:57:12,840] update observation = 201120006
+[17/Sep/2025 16:57:25,586] SIGNAL : pre_save Observation(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:57:25,587] handle_pre_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:57:25,624] handle_post_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 16:57:25,625] update observation = 201120006
+[17/Sep/2025 17:14:27,849] SIGNAL : pre_save Observation(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 17:14:27,849] handle_pre_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 17:14:27,865] handle_post_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 17:14:27,865] update observation = 201120006
+[17/Sep/2025 17:14:27,871] SIGNAL : pre_save Observation(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 17:14:27,872] handle_pre_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 17:14:27,879] handle_post_save(201120006 - Flora and Eugenia - Cetus, Flora, Eugenia)
+[17/Sep/2025 17:14:27,880] update observation = 201120006
+[18/Sep/2025 20:45:39,138] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:45:39,138] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:45:39,154] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:45:39,154] update observation = 211009004
+[18/Sep/2025 20:47:00,374] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:47:00,374] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:47:00,391] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:47:00,391] update observation = 211009004
+[18/Sep/2025 20:47:56,297] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:47:56,297] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:47:56,314] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:47:56,315] update observation = 211009004
+[18/Sep/2025 20:48:38,368] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:48:38,368] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:48:38,378] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:48:38,378] update observation = 211009004
+[18/Sep/2025 20:51:22,615] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:51:22,615] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:51:22,625] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:51:22,625] update observation = 211009004
+[18/Sep/2025 20:51:25,600] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:51:25,601] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:51:25,618] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:51:25,618] update observation = 211009004
+[18/Sep/2025 20:51:59,912] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:51:59,912] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:51:59,930] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:51:59,930] update observation = 211009004
+[18/Sep/2025 20:53:19,061] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:53:19,061] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:53:19,093] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:53:19,093] update observation = 211009004
+[18/Sep/2025 20:55:25,902] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:55:25,903] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:55:25,910] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:55:25,911] update observation = 211009004
+[18/Sep/2025 20:58:09,961] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:58:09,962] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:58:09,977] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:58:09,977] update observation = 211009004
+[18/Sep/2025 20:59:49,653] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:59:49,653] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:59:49,669] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[18/Sep/2025 20:59:49,669] update observation = 211009004
+[19/Sep/2025 19:04:56,869] SIGNAL : pre_save Observation(211009004 - Jovians 8 oct 2021 - Jupiter)
+[19/Sep/2025 19:04:56,869] handle_pre_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[19/Sep/2025 19:04:56,878] handle_post_save(211009004 - Jovians 8 oct 2021 - Jupiter)
+[19/Sep/2025 19:04:56,878] update observation = 211009004
+[19/Sep/2025 19:35:47,413] SIGNAL : pre_save Observation(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 19:35:47,413] handle_pre_save(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 19:35:47,430] handle_post_save(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 19:35:47,430] update observation = 250420002
+[19/Sep/2025 19:40:13,857] SIGNAL : pre_save Observation(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 19:40:13,858] handle_pre_save(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 19:40:13,875] handle_post_save(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 19:40:13,876] update observation = 250420002
+[19/Sep/2025 19:40:22,894] SIGNAL : pre_save Observation(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 19:40:22,894] handle_pre_save(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 19:40:22,903] handle_post_save(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 19:40:22,903] update observation = 250420002
+[19/Sep/2025 19:41:05,473] SIGNAL : pre_save Observation(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 19:41:05,473] handle_pre_save(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 19:41:05,497] handle_post_save(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 19:41:05,497] update observation = 250420002
+[19/Sep/2025 20:17:56,379] SIGNAL : pre_save Observation(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 20:17:56,379] handle_pre_save(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 20:17:56,387] handle_post_save(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 20:17:56,387] update observation = 250420002
+[19/Sep/2025 20:44:30,786] SIGNAL : pre_save Observation(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 20:44:30,787] handle_pre_save(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 20:44:30,796] handle_post_save(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 20:44:30,796] update observation = 250420002
+[19/Sep/2025 20:47:00,081] SIGNAL : pre_save Observation(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 20:47:00,082] handle_pre_save(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 20:47:00,090] handle_post_save(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[19/Sep/2025 20:47:00,090] update observation = 250420002
+[20/Sep/2025 19:20:37,758] SIGNAL : pre_save Observation(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[20/Sep/2025 19:20:37,758] handle_pre_save(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[20/Sep/2025 19:20:37,768] handle_post_save(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[20/Sep/2025 19:20:37,768] update observation = 250420002
+[20/Sep/2025 19:20:51,319] SIGNAL : pre_save Observation(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[20/Sep/2025 19:20:51,319] handle_pre_save(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[20/Sep/2025 19:20:51,334] handle_post_save(250420002 - k2-18 zoom - k2-18, Leo, Virgo)
+[20/Sep/2025 19:20:51,334] update observation = 250420002
+[18/Oct/2026 17:23:05,664] SIGNAL : pre_save Observation(250405003 - Markanian Chain - Virgo Cluster, M58, M60, M84, M86, M87, M88, M89, M90, M91, M99, M100)
+[18/Oct/2026 17:23:05,665] handle_pre_save(250405003 - Markanian Chain - Virgo Cluster, M58, M60, M84, M86, M87, M88, M89, M90, M91, M99, M100)
+[18/Oct/2026 17:23:05,693] handle_post_save(250405003 - Markanian Chain - Virgo Cluster, M58, M60, M84, M86, M87, M88, M89, M90, M91, M99, M100)
+[18/Oct/2026 17:23:05,693] update observation = 250405003

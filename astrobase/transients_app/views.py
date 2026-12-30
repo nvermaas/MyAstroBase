@@ -42,25 +42,7 @@ class AsteroidsAllView(generics.ListAPIView):
     pagination_class = NoPagination
 
 
-class TransientView(generics.ListAPIView):
-    model = Transient
-    queryset = Transient.objects.all()
-    serializer_class = TransientSerializer
-
-    # override the list method to be able to plug in my transient business logic
-    def list(self, request):
-
-        try:
-            name = self.request.query_params['name']
-        except:
-            name = "eros"
-
-        # uses astropy to also calc emphemeris
-        my_transients = algorithms.get_transients(name)
-        return Response(my_transients)
-
-
-
+# http://localhost:8000/my_astrobase/minor_planets/?name=ceres&timestamp=2025-09-17T08:55:59Z
 class MinorPlanetsView(generics.ListAPIView):
     model = Transient
     queryset = Transient.objects.all()
@@ -165,6 +147,31 @@ class PlanetView(generics.ListAPIView):
 
          # call to the business logic that returns a list of moonphase
         my_planet,_ = algorithms.get_planet(name,timestamp)
+
+        return Response(my_planet)
+
+
+class BrightMoonView(generics.ListAPIView):
+    model = Transient
+    queryset = Transient.objects.all()
+    serializer_class = TransientSerializer
+
+    # override the list method to be able to plug in my transient business logic
+    def list(self, request):
+
+        try:
+            name = self.request.query_params['name']
+        except:
+            name = "Ganymede"
+
+        try:
+            s = self.request.query_params['timestamp']
+            timestamp = datetime.datetime.strptime(s,algorithms.DJANGO_TIME_FORMAT)
+        except:
+            timestamp = datetime.datetime.now()
+
+         # call to the business logic that returns a list of moonphase
+        my_planet,_ = algorithms.get_bright_moon(name,timestamp)
 
         return Response(my_planet)
 

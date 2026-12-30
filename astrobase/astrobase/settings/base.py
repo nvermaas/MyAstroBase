@@ -27,7 +27,7 @@ DEBUG = True
 
 ALLOWED_HOSTS = ['*']
 CORS_ORIGIN_ALLOW_ALL = True
-CSRF_TRUSTED_ORIGINS = ["https://uilennest.net","https://web-of-wyrd.nl","http://127.0.0.1:8000"]
+CSRF_TRUSTED_ORIGINS = ["https://uilennest.net","https://web-of-wyrd.nl","http://127.0.0.1:8000", "https://woodland.uilennest.net", "https://middle-earth.uilennest.net"]
 
 # Application definition
 
@@ -219,6 +219,11 @@ try:
 except:
     BACKEND_HOST = 'https://uilennest.net/'
 
+try:
+    DATA_HOST = os.environ['DATA_HOST']
+except:
+    DATA_HOST = "https://uilennest.net/astrobase/data"
+
 # because the backend runs in docker, it can only access a the /shared volume
 # at OS level the URL and ROOT are connected through a symbolic link
 #MEDIA_URL = 'https://uilennest.net/astrobase/media/'
@@ -228,29 +233,19 @@ MEDIA_ROOT = '/landing_pad'
 DEFAULT_AUTO_FIELD = 'django.db.models.AutoField'
 
 ASTROMETRY_HOST = "http://nova.astrometry.net/api"
-#DATA_HOST = "https://uilennest.net/data_on_yggdrasil/astrobase/data"
-DATA_HOST = "https://uilennest.net/astrobase/data"
-#DATA_HOST = os.path.join(BACKEND_HOST, 'data_on_yggdrasil/astrobase/data')
 
-ASTROMETRY_HOST = "http://nova.astrometry.net/api"
-
-#REPOSITORY_URL = 'https://uilennest.net/astrobase/repository/'
 REPOSITORY_URL = os.path.join(BACKEND_HOST, 'astrobase/repository/')
 REPOSITORY_ROOT = '/shared/repository'
 
-#MY_ASTEROIDS_URL = "https://uilennest.net/astrobase/repository/asteroids.txt"
 MY_ASTEROIDS_URL = os.path.join(BACKEND_HOST, 'astrobase/repository/asteroids.txt')
 MY_ASTEROIDS_ROOT = "/shared/repository/asteroids.txt"
 
-#MY_HIPPARCOS_URL = "https://uilennest.net/astrobase/repository/hip_main.dat"
 MY_HIPPARCOS_URL = os.path.join(BACKEND_HOST, 'astrobase/repository/hip_main.dat')
 MY_HIPPARCOS_ROOT = "/shared/repository/hip_main.dat"
 
-#MY_EXOPLANETS_URL = "https://uilennest.net/astrobase/repository/exoplanets.csv"
 MY_EXOPLANETS_URL = os.path.join(BACKEND_HOST, 'astrobase/repository/exoplanets.csv')
 MY_EXOPLANETS_ROOT = "/shared/repository/exoplanets.csv"
 
-#MY_HYG_URL = "https://uilennest.net/astrobase/repository/hygdata.sqlite3"
 MY_HYG_URL = os.path.join(BACKEND_HOST, 'astrobase/repository/hygdata.sqlite3')
 MY_HYG_ROOT = "/shared/repository/hygdata.sqlite3"
 
